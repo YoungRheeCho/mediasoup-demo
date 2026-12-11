@@ -9,7 +9,7 @@ export function getProtooUrl(params) {
 
 	//const hostname = window.location.hostname;
 	// 10.20.13.197를 haporxy 서버로 고정
-	const hostname = '10.20.13.175'; // yun: HA Proxy's IP addr
+	const hostname = '10.20.12.95'; // yun: HA Proxy's IP addr
 	const protocol = 'wss';
 	const query = qs.stringify(params);
 	
